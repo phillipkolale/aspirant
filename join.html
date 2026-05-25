@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Take Civic Action | Join the Movement</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .donation-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+            transform-style: preserve-3d;
+        }
+        .donation-card {
+            background: #FFFFFF;
+            border: 1px solid rgba(255,255,255,0.6);
+            border-radius: 14px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: var(--shadow-3d-ambient);
+            transform-style: preserve-3d;
+            will-change: transform;
+        }
+        .mpesa-header { border-top: 6px solid #2ECC71; }      
+        .airtel-header { border-top: 6px solid #E74C3C; }     
+        .bank-header { border-top: 6px solid var(--uda-green); } 
+        
+        .provider-logo { font-size: 26px; font-weight: 900; margin-bottom: 15px; }
+        .mpesa-color { color: #2ECC71; }
+        .airtel-color { color: #E74C3C; }
+        
+        .financial-metric {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--text-black);
+            margin: 20px 0 10px 0;
+            background: #F1F5F9;
+            padding: 12px;
+            border-radius: 8px;
+            border: 2px dashed #CBD5E1;
+        }
+        @media (max-width: 968px) { .donation-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="brand-identity">
+                <div class="party-logo-badge">UDA 🚜</div>
+                <a href="index.html" class="logo-text">VOTE<span>UG</span></a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Campaign Hub</a></li>
+                    <li><a href="manifesto.html">The Vision & Manifesto</a></li>
+                    <li><a href="join.html" class="active">Take Civic Action</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section" style="padding-bottom: 30px;">
+        <h2>Connect With Our Grassroots Network</h2>
+        <p style="margin-bottom: 45px;">Real transformation starts at the grassroots level. You can help shape the future of our county by signing up for our volunteer network, tracking campaign events, or visiting our main coordination office.</p>
+
+        <div class="grid-2">
+            <div class="surface-card">
+                <h3>Volunteer Mobilization Portal</h3>
+                <p style="font-size: 14px; opacity:0.8; margin-bottom: 25px;">Step up to lead change in your ward. Sign up below to join our grassroots mobilization team.</p>
+                
+                <form action="#" method="POST" class="form-layout" onsubmit="alert('Thank you for registering. Our Sub-County Coordinator will contact you shortly.'); return false;">
+                    <div class="input-block">
+                        <label style="font-weight:700; font-size:13px; display:block; margin-bottom:8px;">Your Full Name</label>
+                        <input type="text" class="field-control" placeholder="e.g., Jane Chepkoech" required>
+                    </div>
+                    <div class="input-block">
+                        <label style="font-weight:700; font-size:13px; display:block; margin-bottom:8px;">Mobile Number (M-Pesa/Airtel Connected)</label>
+                        <input type="tel" class="field-control" placeholder="e.g., 0712345678" required>
+                    </div>
+                    <div class="input-block">
+                        <label style="font-weight:700; font-size:13px; display:block; margin-bottom:8px;">Your Sub-County Base</label>
+                        <select class="field-control" required>
+                            <option value="">-- Choose Sub-County --</option>
+                            <option value="turbo">Turbo Sub-County</option>
+                            <option value="soy">Soy Sub-County</option>
+                            <option value="ainabkoi">Ainabkoi Sub-County</option>
+                            <option value="kapseret">Kapseret Sub-County</option>
+                            <option value="kesses">Kesses Sub-County</option>
+                            <option value="moiben">Moiben Sub-County</option>
+                        </select>
+                    </div>
+                    <div class="input-block">
+                        <label style="font-weight:700; font-size:13px; display:block; margin-bottom:8px;">Primary Area of Support</label>
+                        <select class="field-control" required>
+                            <option value="">-- Choose Support Role --</option>
+                            <option value="coordinator">Ward-Level Coordination Team</option>
+                            <option value="agent">Polling Station Monitoring Specialist</option>
+                            <option value="logistics">Event Planning & Logistics Support</option>
+                            <option value="digital">Digital Strategy & Social Media Advocacy</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%; margin-top: 10px;">Enlist In The Hustler Caravan</button>
+                </form>
+            </div>
+
+            <div style="transform-style: preserve-3d;">
+                <div class="surface-card" style="border-top-color: var(--uda-yellow);">
+                    <h3>Campaign Headquarters</h3>
+                    <p>Hustler Mobilization Center, 3rd Floor,<br>Eldoret Central Business District,<br>Uasin Gishu County, Kenya.</p>
+                </div>
+
+                <div class="surface-card">
+                    <h3>Direct Communication Inquiries</h3>
+                    <p><strong>Hotline Contact:</strong> +254 (0) 700 111222<br><strong>Secure Mail Routing:</strong> info@uasingishuwomenrep.co.ke</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+        <h2>Transparent Campaign Financing</h2>
+        <p>We welcome transparent contributions from ordinary citizens who believe in our bottom-up economic vision. Your support drives logistics, materials production, and town-hall meetings across our 30 elective wards.</p>
+        
+        <div class="donation-grid">
+            <div class="donation-card mpesa-header">
+                <div class="provider-logo mpesa-color">M-Pesa 📱</div>
+                <h3>Lipa Na M-Pesa</h3>
+                <p style="font-size: 14px; margin-top: 5px; opacity:0.8;">Fast, secure mobile deposit direct to the campaign treasury.</p>
+                <div class="financial-metric">Paybill: 509509</div>
+                <p style="font-size: 13px; font-weight: 700; color: #64748B;">Account: [Your Mobile No.]</p>
+            </div>
+
+            <div class="donation-card airtel-header">
+                <div class="provider-logo airtel-color">Airtel Money 🔴</div>
+                <h3>Airtel Till</h3>
+                <p style="font-size: 14px; margin-top: 5px; opacity:0.8;">Instant mobile financing option for Airtel network users.</p>
+                <div class="financial-metric">Till No: 7654321</div>
+                <p style="font-size: 13px; font-weight: 700; color: #64748B;">Business Name: UG Women Campaign</p>
+            </div>
+
+            <div class="donation-card bank-header">
+                <div class="provider-logo" style="color: var(--uda-green);">Bank Wire 🏦</div>
+                <h3>Direct EFT / Swift</h3>
+                <p style="font-size: 14px; margin-top: 5px; opacity:0.8;">Best suited for legal entities, diaspora supporters, and corporate checks.</p>
+                <div class="financial-metric" style="font-size:14px; text-align:left; padding-left:10px; line-height:1.4;">
+                    <strong>Bank:</strong> KCB Bank Kenya<br>
+                    <strong>Branch:</strong> Eldoret Main<br>
+                    <strong>A/C No:</strong> 1234567890
+                </div>
+                <p style="font-size: 13px; font-weight: 700; color: #64748B;">Swift Code: KCBLKENX</p>
+            </div>
+        </div>
+        
+        <div class="surface-card" style="margin-top: 40px; text-align: center; padding: 25px;">
+            <p style="font-size: 13px; margin-bottom: 0; opacity: 0.7;">
+                *All financial allocations are audited in accordance with the Election Campaign Financing Act of Kenya. Official receipts are issued immediately upon confirmation of receipt via our finance secretariat.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-wrap">
+            <div class="footer-text">
+                <h4>Uasin Gishu County Women Representative Campaign</h4>
+                <p>Official United Democratic Alliance (UDA) Grassroots Deployment Hub © 2026</p>
+            </div>
+            <div>
+                <a href="join.html" class="btn btn-accent" style="padding: 10px 20px; font-size:13px; box-shadow:none;">Mobilization Center</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INLINE 3D PARALLAX TILT ENGINE (Includes surface cards and donation gateways) -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const elements = document.querySelectorAll(".surface-card, .donation-card");
+            elements.forEach(el => {
+                let rect = el.getBoundingClientRect();
+                const resetRect = () => { rect = el.getBoundingClientRect(); };
+                window.addEventListener("resize", resetRect); window.addEventListener("scroll", resetRect);
+
+                el.addEventListener("mousemove", (e) => {
+                    const mouseX = e.clientX - rect.left;
+                    const mouseY = e.clientY - rect.top;
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    const tiltX = ((centerY - mouseY) / centerY) * 10;
+                    const tiltY = ((mouseX - centerX) / centerX) * 10;
+
+                    el.style.transform = `perspective(1000px) rotateX(${tiltX}deg) rotateY(${tiltY}deg) translateY(-6px) translateZ(10px)`;
+                    el.style.transition = "transform 0.05s linear";
+                });
+
+                el.addEventListener("mouseleave", () => {
+                    el.style.transform = "perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0) translateZ(0)";
+                    el.style.transition = "transform 0.4s ease";
+                });
+            });
+        });
+    </script>
+</body>
+</html>

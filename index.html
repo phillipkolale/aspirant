@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uasin Gishu Women Rep Campaign Hub | UDA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="brand-identity">
+                <div class="party-logo-badge">UDA 🚜</div>
+                <a href="index.html" class="logo-text">VOTE<span>UG</span></a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Campaign Hub</a></li>
+                    <li><a href="manifesto.html">The Vision & Manifesto</a></li>
+                    <li><a href="join.html">Take Civic Action</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-banner">
+        <div class="hero-tagline">Kazi ni Kazi • All Hustles Matter</div>
+        <h1>Empowering Grassroots Hustles,<br>Securing Our County's Future.</h1>
+        <p class="hero-para">Uasin Gishu deserves accountable governance, deliberate economic inclusion for small businesses, and a transparent implementation of the bottom-up economic empowerment agenda.</p>
+        <div class="hero-actions">
+            <a href="manifesto.html" class="btn btn-accent">Download Our Manifesto [📂]</a>
+            <a href="join.html" class="btn">Join The Hustler Caravan [➔]</a>
+        </div>
+    </section>
+
+    <section class="section grid-2">
+        <div style="padding-top: 20px;">
+            <h2>A Leadership System Rooted in the Community</h2>
+            <p>Our campaign for the Women Representative position in Uasin Gishu County is built on an unshakeable foundation: **direct accountability to the regular worker**. From our agricultural zones in Moiben and Soy to the bustling business hubs of Eldoret Town, Kapseret, Kesses, Turbo, and Ainabkoi, every voice matters.</p>
+            <p>As your next Women Representative, my office will move beyond empty rhetoric. We are establishing structural frameworks designed to protect small traders, secure comprehensive medical safety nets, and guarantee fair resource allocation across all sub-counties.</p>
+        </div>
+        <div class="surface-card" style="border-top-color: var(--uda-yellow);">
+            <h3>The Hustler Movement Guarantee</h3>
+            <p style="margin-bottom: 25px;">Guided by our party's core values, we stand for the dignity of labor and economic self-reliance. This office will focus on delivering real, practical progress rather than maintaining bureaucratic roadblocks.</p>
+            <a href="manifesto.html" class="btn" style="width: 100%;">Review Full Ward Strategy</a>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>The 3 Pillars of Economic Transformation</h2>
+        <div class="grid-3" style="margin-top: 20px;">
+            <div class="surface-card">
+                <h3>1. Grassroots Capital</h3>
+                <p>Establishing localized micro-credit frameworks and financial models to shelter small merchants and local agricultural markets from unfair lending setups.</p>
+            </div>
+            <div class="surface-card">
+                <h3>2. Transparent Oversight</h3>
+                <p>Enforcing complete transparency in the administration of NGAAF, educational bursaries, and social welfare programs across all 30 electoral wards.</p>
+            </div>
+            <div class="surface-card">
+                <h3>3. Value-Addition Labs</h3>
+                <p>Providing women agricultural groups, dairy co-operatives, and cottage industries with modern equipment to process goods locally, increasing profitability.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-wrap">
+            <div class="footer-text">
+                <h4>Uasin Gishu County Women Representative Campaign</h4>
+                <p>Official United Democratic Alliance (UDA) Grassroots Deployment Hub © 2026</p>
+            </div>
+            <div>
+                <a href="join.html" class="btn btn-accent" style="padding: 10px 20px; font-size:13px; box-shadow:none;">Mobilization Center</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INLINE 3D PARALLAX TILT ENGINE -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const cards = document.querySelectorAll(".surface-card");
+            cards.forEach(card => {
+                let rect = card.getBoundingClientRect();
+                const resetRect = () => { rect = card.getBoundingClientRect(); };
+                window.addEventListener("resize", resetRect); window.addEventListener("scroll", resetRect);
+
+                card.addEventListener("mousemove", (e) => {
+                    const mouseX = e.clientX - rect.left;
+                    const mouseY = e.clientY - rect.top;
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    const tiltX = ((centerY - mouseY) / centerY) * 10;
+                    const tiltY = ((mouseX - centerX) / centerX) * 10;
+
+                    card.style.transform = `perspective(1000px) rotateX(${tiltX}deg) rotateY(${tiltY}deg) translateY(-6px) translateZ(10px)`;
+                    card.style.transition = "transform 0.05s linear";
+                });
+
+                card.addEventListener("mouseleave", () => {
+                    card.style.transform = "perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0) translateZ(0)";
+                    card.style.transition = "transform 0.4s ease";
+                });
+            });
+        });
+    </script>
+</body>
+</html>

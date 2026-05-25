@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Vision & Manifesto | Uasin Gishu Campaign</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="brand-identity">
+                <div class="party-logo-badge">UDA 🚜</div>
+                <a href="index.html" class="logo-text">VOTE<span>UG</span></a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Campaign Hub</a></li>
+                    <li><a href="manifesto.html" class="active">The Vision & Manifesto</a></li>
+                    <li><a href="join.html">Take Civic Action</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section">
+        <h2>Our Legislative Mandate & County Action Plan</h2>
+        <p style="margin-bottom: 45px; font-size: 18px; max-width: 800px;">Our manifesto is a realistic development strategy structured to support small business owners, secure funding pipelines, and safeguard the interests of every family across Uasin Gishu County.</p>
+
+        <div class="grid-2">
+            <div class="surface-card">
+                <h3>National Legislative Priorities</h3>
+                <p style="margin-bottom:15px;">The core duty of a Women Representative is robust legislation in the National Assembly. Our legislative strategy focuses on:</p>
+                <ul class="pillar-list">
+                    <li>Sponsoring bills to protect small-scale cross-border traders and regional distributors from double taxation.</li>
+                    <li>Advocating for increased allocations to the National Government Affirmative Action Fund (NGAAF).</li>
+                    <li>Pushing for continuous agricultural subsidies that protect family-owned farms from price shocks.</li>
+                </ul>
+            </div>
+
+            <div class="surface-card">
+                <h3>Sub-County Allocation Strategy</h3>
+                <p style="margin-bottom:15px;">We ensure that county-level affirmative action funds are distributed evenly and fairly across all sub-counties:</p>
+                <ul class="pillar-list">
+                    <li><strong>Turbo & Soy:</strong> Focused on funding youth innovations and establishing digital work centers.</li>
+                    <li><strong>Ainabkoi & Kapseret:</strong> Providing commercial equipment and coolers to women dairy co-operatives.</li>
+                    <li><strong>Kesses & Moiben:</strong> Investing in solar-powered processing equipment for grain and horticultural farming.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="surface-card" style="margin-top: 40px; border-left: 5px solid var(--uda-yellow);">
+            <h3>Our Accountability Pledge: Quarterly Town Hall Fora</h3>
+            <p>Leadership shouldn't disappear after the election. To maintain transparent governance, our office guarantees the creation of **Quarterly Civic Town Halls**. These public forums will rotate across major centers like Eldoret CBD, Moi's Bridge, Burnt Forest, and Matunda. These events give every resident a direct channel to review financial records, scrutinize bursary recipient selections, and voice community concerns directly to their representative.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-wrap">
+            <div class="footer-text">
+                <h4>Uasin Gishu County Women Representative Campaign</h4>
+                <p>Official United Democratic Alliance (UDA) Grassroots Deployment Hub © 2026</p>
+            </div>
+            <div>
+                <a href="join.html" class="btn btn-accent" style="padding: 10px 20px; font-size:13px; box-shadow:none;">Mobilization Center</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INLINE 3D PARALLAX TILT ENGINE -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const cards = document.querySelectorAll(".surface-card");
+            cards.forEach(card => {
+                let rect = card.getBoundingClientRect();
+                const resetRect = () => { rect = card.getBoundingClientRect(); };
+                window.addEventListener("resize", resetRect); window.addEventListener("scroll", resetRect);
+
+                card.addEventListener("mousemove", (e) => {
+                    const mouseX = e.clientX - rect.left;
+                    const mouseY = e.clientY - rect.top;
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    const tiltX = ((centerY - mouseY) / centerY) * 10;
+                    const tiltY = ((mouseX - centerX) / centerX) * 10;
+
+                    card.style.transform = `perspective(1000px) rotateX(${tiltX}deg) rotateY(${tiltY}deg) translateY(-6px) translateZ(10px)`;
+                    card.style.transition = "transform 0.05s linear";
+                });
+
+                card.addEventListener("mouseleave", () => {
+                    card.style.transform = "perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0) translateZ(0)";
+                    card.style.transition = "transform 0.4s ease";
+                });
+            });
+        });
+    </script>
+</body>
+</html>
